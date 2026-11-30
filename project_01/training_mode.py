@@ -1,12 +1,42 @@
 """
+--------------------------------------------------------------------------
+Training_Mode
+--------------------------------------------------------------------------
+License:   
+Copyright 2026 - Asher Yellen
+
+Redistribution and use in source and binary forms, with or without 
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this 
+list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice, 
+this list of conditions and the following disclaimer in the documentation 
+and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its contributors 
+may be used to endorse or promote products derived from this software without 
+specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" 
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE 
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE 
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE 
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL 
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR 
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER 
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, 
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE 
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+--------------------------------------------------------------------------
+"""
+
+"""
 training_mode.py -- terminal stand-in for the Morse trainer.
 
 Flow: mode select -> show letter -> flash/buzz its Morse -> user keys it in
 -> correct = next letter, wrong = replay and retry.
-
-The ONLY things you should need to touch are the three adapter functions
-marked "ADAPT ME" -- they wrap your existing MorseCode / Indicator / MorseKey
-classes. Everything else is independent of your hardware classes.
 """
 
 import time
@@ -24,7 +54,6 @@ import morse_code
 # ADAPT ME: three thin wrappers around your real code
 # ---------------------------------------------------------------------------
 def letter_to_morse(letter):
-    """'A' -> '.-'   (swap in whatever your MorseCode class calls this)"""
     return morse_code.encode_char(letter)
 
 
@@ -44,8 +73,7 @@ def read_letter(key):
 
 
 # ---------------------------------------------------------------------------
-# Display stand-in. When the TFT arrives, write a Display class with the same
-# three methods and pass it in instead -- TrainingMode won't change.
+# Display stand-in, for use without TFT
 # ---------------------------------------------------------------------------
 class TerminalDisplay:
     def show_menu(self, options, selected):
