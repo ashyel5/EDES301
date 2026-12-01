@@ -49,16 +49,16 @@ python3 main.py
 
 ## File Overview
 
-    File            |   Purpose 
---------------------|-----------
-    button.py       |   Button class
-    config.py       |   Pin assignments, settings
-configure_pins.sh   |   Display pin assignments
-    display.py      |   Display class
-    indicator.py    |   Indicator class (LED and buzzer)
-    main.py         |   Entry point
-    morse_code.py   |   Converts between morse and letters
-    morse_key.py    |   Converts button press to morse
-    run             |   Handles autorun
-    training_mode.py|   Manages Training Mode
-    typing_mode.py  |   Manages Typing Mode
+| File | Purpose |
+|------|---------|
+| `button.py` | Button class |
+| `config.py` | Pin assignments, settings |
+| `configure_pins.sh` | Display pin assignments |
+| `display.py` | Display class |
+| `indicator.py` | Indicator class (LED and buzzer) |
+| `main.py` | Entry point |
+| `morse_code.py` | Converts between morse and letters |
+| `morse_key.py` | Converts button press to morse |
+| `run` | Handles autorun |
+| `training_mode.py` | Manages Training Mode |
+| `typing_mode.py` | Manages Typing Mode |
