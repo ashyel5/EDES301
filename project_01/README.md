@@ -33,7 +33,7 @@ cd EDES301/project_01
 ```bash
 config-pin P1_06 spi_cs
 config-pin P1_08 spi_sclk
-config-pin P1_12 spi_d0
+config-pin P1_12 spi
 ```
 
 ## Running Project
